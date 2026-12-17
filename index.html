@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gobernar con Datos 2026 · Memoria Digital del Curso · Universidad de Chile</title>
-  <meta name="description" content="Memoria digital del electivo Gobernar con Datos (2026, Facultad de Gobierno, Universidad de Chile). Cuatro gabinetes, infografías de resultados, ecosistema de IA verificable y presupuesto Decreto 854." />
+  <title>Gobernar con Datos 2026 · Memoria Digital · Universidad de Chile</title>
+  <meta name="description" content="Memoria digital del electivo Gobernar con Datos (2026, Facultad de Gobierno, Universidad de Chile). Cuatro casos de política pública diseñados con datos reales e inteligencia artificial verificable." />
   <link rel="canonical" href="https://evegat.cl/memorias/gobernar-con-datos-2026/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_CL" />
   <meta property="og:title" content="Gobernar con Datos 2026 · Memoria Digital del Curso" />
-  <meta property="og:description" content="15 semanas, 4 gabinetes de Administración Pública (U. de Chile) y 1 Expediente único: datos públicos reales, ecosistema de IA y presupuesto Decreto 854." />
+  <meta property="og:description" content="Cuatro problemas públicos de Chile abordados por estudiantes de Administración Pública con datos abiertos reales, diseño de servicios, IA verificable y presupuesto público." />
   <meta property="og:url" content="https://evegat.cl/memorias/gobernar-con-datos-2026/" />
   <meta property="og:image" content="https://evegat.cl/memorias/gobernar-con-datos-2026/og-image.png" />
   <meta property="og:image:width" content="600" />
@@ -18,106 +18,85 @@
   <meta name="twitter:title" content="Gobernar con Datos 2026 · Memoria Digital del Curso" />
   <meta name="twitter:image" content="https://evegat.cl/memorias/gobernar-con-datos-2026/og-image.png" />
   <style>
-    :root{--bg:#f8f8f5;--sf:#fff;--s2:#f1f1ec;--ink:#111;--mut:#4c4c47;--ln:#111;--ls:rgba(17,17,17,.16);--gl:rgba(17,17,17,.045);--ac:#1b3bff;--as:#e9eeff;--lm:#d4ff00;--c1:#1b3bff;--c2:#0e8a5f;--c3:#c83e3b;--c4:#c77200;--rw:78px;--mw:1220px;--fd:'Space Grotesk','Segoe UI',system-ui,sans-serif;--fs:'Inter','Segoe UI',system-ui,sans-serif;--fm:'IBM Plex Mono','Cascadia Mono',Consolas,monospace}
-    html[data-theme="dark"]{--bg:#111;--sf:#181818;--s2:#222220;--ink:#f5f5f0;--mut:#b5b5ad;--ln:#f5f5f0;--ls:rgba(245,245,240,.22);--gl:rgba(245,245,240,.055);--ac:#6c87ff;--as:#1b2242;--c1:#6c87ff;--c2:#2dd496;--c3:#ff6b68;--c4:#f5a623}
+    :root{--bg:#f8f8f5;--sf:#fff;--s2:#f1f1ec;--ink:#111;--mut:#555550;--ln:#111;--ls:rgba(17,17,17,.14);--gl:rgba(17,17,17,.04);--ac:#1b3bff;--lm:#d4ff00;--mw:1140px;--fd:'Space Grotesk','Segoe UI',system-ui,sans-serif;--fs:'Inter','Segoe UI',system-ui,sans-serif;--fm:'IBM Plex Mono','Cascadia Mono',Consolas,monospace}
+    html[data-theme="dark"]{--bg:#111;--sf:#181818;--s2:#222220;--ink:#f5f5f0;--mut:#b2b2aa;--ln:#f5f5f0;--ls:rgba(245,245,240,.2);--gl:rgba(245,245,240,.05);--ac:#6c87ff}
     *,*::before,*::after{box-sizing:border-box}
-    html{scroll-behavior:smooth;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fs);-webkit-font-smoothing:antialiased}
-    body{margin:0;overflow-x:clip;max-width:100%;background:var(--bg);background-image:linear-gradient(to right,var(--gl) 1px,transparent 1px),linear-gradient(to bottom,var(--gl) 1px,transparent 1px);background-size:40px 40px}
-    a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+    html{scroll-behavior:smooth;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fs);-webkit-font-smoothing:antialiased}
+    body{margin:0;overflow-x:clip;background:var(--bg);background-image:linear-gradient(to right,var(--gl) 1px,transparent 1px),linear-gradient(to bottom,var(--gl) 1px,transparent 1px);background-size:40px 40px}
+    a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
     .skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.6rem 1rem;font:13px var(--fm);z-index:99}.skip-link:focus{left:.5rem;top:.5rem}
-    .topbar{position:sticky;top:0;z-index:50;background:rgba(248,248,245,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
-    html[data-theme="dark"] .topbar{background:rgba(17,17,17,.95)}
-    .ti{max-width:var(--mw);margin:0 auto;padding:.75rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(248,248,245,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+    html[data-theme="dark"] .topbar{background:rgba(17,17,17,.94)}
+    .ti{max-width:var(--mw);margin:0 auto;padding:.8rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
     .brand{font:700 1rem var(--fd);letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-    .nav{display:flex;gap:1.25rem;flex-wrap:wrap}.nav a{font-size:.88rem;font-weight:500;text-decoration:none;border-bottom:1.5px solid transparent}.nav a:hover{color:var(--ac);border-color:var(--ac)}
+    .nav{display:flex;gap:1.5rem;flex-wrap:wrap}.nav a{font-size:.9rem;font-weight:500;text-decoration:none;border-bottom:1.5px solid transparent}.nav a:hover{color:var(--ac);border-color:var(--ac)}
     .inst{font:12px var(--fm);color:var(--mut);white-space:nowrap}
-    .theme-toggle,.mobile-theme{appearance:none;background:var(--sf);color:var(--ink);border:1px solid var(--ln);padding:.3rem .6rem;font:12px var(--fm);cursor:pointer}
+    .theme-toggle,.mobile-theme{appearance:none;background:var(--sf);color:var(--ink);border:1px solid var(--ln);padding:.3rem .65rem;font:12px var(--fm);cursor:pointer}
     .mobile-theme{display:none}
     .pbar{background:var(--lm);border-bottom:1px solid var(--ln);color:#111}
-    .pi{max-width:var(--mw);margin:0 auto;padding:.65rem 1.25rem;display:grid;grid-template-columns:160px 1fr;gap:.85rem;font:12px/1.45 var(--fm)}
-    .pl{font-weight:600;text-transform:uppercase;letter-spacing:.04em}
-    .band{border-bottom:1px solid var(--ln)}
-    .bi{max-width:var(--mw);margin:0 auto;display:grid;grid-template-columns:var(--rw) 1fr}.bi>*{min-width:0}
-    .rail{border-right:1px solid var(--ln);padding:1.5rem .65rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem}
-    .rt{font:11px/1.3 var(--fm);text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
-    .rn{font:600 1rem var(--fm);color:var(--ac)}
-    .cnt{padding:2.1rem 2rem;min-width:0}
-    .k{font:600 12px var(--fm);letter-spacing:.05em;text-transform:uppercase;color:var(--ac);margin:0 0 .65rem}
-    .ht{font:700 clamp(2.4rem,6vw,4.8rem)/.96 var(--fd);letter-spacing:-.035em;text-transform:uppercase;margin:0 0 .85rem}.ht span{color:var(--ac)}
-    .hs{font-size:clamp(.98rem,1.5vw,1.18rem);font-weight:500;max-width:64ch;margin:0 0 1.15rem}
-    .cr{font:12px var(--fm);display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding-bottom:1rem;margin-bottom:1.35rem;border-bottom:1px solid var(--ln)}
-    .cr b{color:var(--ac)}.cr span{color:var(--mut);text-transform:uppercase}
-    .hb{display:grid;grid-template-columns:1.2fr 1fr;gap:1.25rem;align-items:stretch}
-    .hl{font-size:1rem;line-height:1.5;margin:0}
-    .bb{background:#111;color:#f8f8f5;padding:1.05rem 1.25rem;font:12px/1.5 var(--fm);display:flex;flex-direction:column;justify-content:space-between;gap:.65rem}
-    html[data-theme="dark"] .bb,html[data-theme="dark"] .lc{background:#080808;border:1px solid var(--ls)}
-    .hm{display:grid;grid-template-columns:repeat(4,1fr);margin-top:1.35rem;border:1px solid var(--ln);background:var(--sf)}
-    .mc{padding:.8rem 1rem;border-right:1px solid var(--ln)}.mc:last-child{border-right:none}
-    .mv{font:700 1.45rem/1.1 var(--fd)}.mv.b{color:var(--ac)}.ml{font:11px var(--fm);text-transform:uppercase;color:var(--mut);margin-top:.25rem}
-    .st{font:700 clamp(1.65rem,3vw,2.35rem)/1.08 var(--fd);letter-spacing:-.025em;margin:0}
-    .si{max-width:66ch;color:var(--mut);margin:.45rem 0 1.5rem;font-size:.94rem}
+    .pi{max-width:var(--mw);margin:0 auto;padding:.65rem 1.5rem;display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;align-items:baseline;font:12px/1.45 var(--fm)}
+    .pi b{text-transform:uppercase;letter-spacing:.04em}
+    .wrap{max-width:var(--mw);margin:0 auto;padding:0 1.5rem}
+    section{padding:3.5rem 0;border-bottom:1px solid var(--ln)}
+    .k{font:600 12px var(--fm);letter-spacing:.06em;text-transform:uppercase;color:var(--ac);margin:0 0 .75rem}
+    .ht{font:700 clamp(2.6rem,6.4vw,5rem)/.95 var(--fd);letter-spacing:-.035em;text-transform:uppercase;margin:0 0 1rem}.ht span{color:var(--ac)}
+    .lead{font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.5;max-width:58ch;margin:0 0 1.5rem;color:var(--ink)}
+    .meta{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-top:1.15rem;border-top:1px solid var(--ls);font:12px var(--fm);color:var(--mut)}
+    .meta b{color:var(--ac)}
+    .sh{margin-bottom:2rem}
+    .st{font:700 clamp(1.75rem,3.2vw,2.45rem)/1.08 var(--fd);letter-spacing:-.025em;margin:0}
+    .si{max-width:58ch;color:var(--mut);margin:.5rem 0 0;font-size:.98rem}
 
-    /* 2x2 Visual Case Grid */
-    .cgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin-bottom:1.75rem}
-    .ccard{appearance:none;text-align:left;background:var(--sf);color:var(--ink);border:1.5px solid var(--ln);padding:0;cursor:pointer;display:flex;flex-direction:column;transition:transform .14s ease,box-shadow .14s ease;position:relative;overflow:hidden}
-    .ccard:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--ln)}
-    .ccard.on{box-shadow:5px 5px 0 var(--cc,var(--ac));border-color:var(--cc,var(--ac))}
-    .cbar{height:6px;width:100%;background:var(--cc,var(--ac))}
-    .cbody{padding:1.2rem 1.3rem 1.15rem;display:flex;flex-direction:column;gap:.8rem;flex:1}
-    .ctop{display:flex;justify-content:space-between;align-items:center;gap:.75rem}
-    .cnum{display:inline-flex;align-items:center;gap:.45rem;font:600 12px var(--fm);text-transform:uppercase;color:var(--cc,var(--ac))}
-    .cico{width:34px;height:34px;border:1px solid var(--ln);display:grid;place-items:center;background:var(--s2);flex-shrink:0}
-    .ctit{font:700 1.25rem/1.18 var(--fd);margin:0;letter-spacing:-.02em}
-    .chero{display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:center;padding:.8rem .95rem;background:var(--s2);border:1px solid var(--ls)}
-    .cbig{font:700 1.9rem/1 var(--fd);color:var(--cc,var(--ac));letter-spacing:-.03em}
-    .clbl{font:12px/1.35 var(--fm);color:var(--ink)}
-    .clbl small{display:block;color:var(--mut);margin-top:.15rem}
-    .cmini{width:100%}.cmini svg{display:block;width:100%;height:auto}
-    .cfoot{display:flex;justify-content:space-between;align-items:center;padding-top:.65rem;border-top:1px dashed var(--ls);font:600 11px var(--fm);text-transform:uppercase;color:var(--mut)}
-    .ccard.on .cfoot{color:var(--cc,var(--ac))}
+    /* Editorial Illustrated Case Grid */
+    .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+    .card{background:var(--sf);border:1px solid var(--ln);display:flex;flex-direction:column;overflow:hidden}
+    .art{aspect-ratio:16/9;background:#f8f8f5;border-bottom:1px solid var(--ln);overflow:hidden}
+    .art img{display:block;width:100%;height:100%;object-fit:cover}
+    .cb{padding:1.5rem 1.6rem 1.4rem;display:flex;flex-direction:column;gap:1rem;flex:1}
+    .ctop{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;font:600 12px var(--fm);text-transform:uppercase;letter-spacing:.04em}
+    .ctop .num{color:var(--ac)}.ctop .loc{color:var(--mut);font-weight:400}
+    .card h3{font:700 1.4rem/1.18 var(--fd);letter-spacing:-.02em;margin:0}
+    .stat{display:flex;align-items:baseline;gap:.85rem;padding:.75rem .95rem;background:var(--s2);border-left:4px solid var(--ac)}
+    .stat b{font:700 1.65rem/1 var(--fd);color:var(--ac);white-space:nowrap}
+    .stat span{font-size:.86rem;color:var(--ink);line-height:1.35}
+    .pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.55rem;font-size:.93rem}
+    .pts li strong{font-weight:600;color:var(--ink)}
+    .pts li{color:var(--mut)}
+    details{margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--ls);font-size:.86rem}
+    summary{cursor:pointer;font:600 12px var(--fm);text-transform:uppercase;letter-spacing:.03em;color:var(--ac);list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary::before{content:'+ ';font-weight:700}
+    details[open] summary::before{content:'− '}
+    .det{margin-top:.7rem;color:var(--mut);display:flex;flex-direction:column;gap:.4rem;font-size:.85rem}
+    .det b{color:var(--ink)}
 
-    /* Active Spotlight Visual Panel */
-    .spot{background:var(--sf);border:2px solid var(--ln);margin-bottom:1.75rem}
-    .spot-h{padding:1.35rem 1.5rem;border-bottom:1px solid var(--ln);display:flex;justify-content:space-between;align-items:flex-start;gap:1.25rem;flex-wrap:wrap;background:var(--s2)}
-    .spot-t{font:700 clamp(1.35rem,2.4vw,1.8rem)/1.15 var(--fd);margin:.35rem 0 .25rem;letter-spacing:-.02em}
-    .spot-d{margin:0;font-size:.93rem;color:var(--mut);max-width:68ch}
-    .spot-pills{display:flex;flex-wrap:wrap;gap:.4rem}
-    .bg{display:inline-block;padding:.18rem .5rem;font:600 11px var(--fm);border:1px solid var(--ln);background:var(--sf);text-transform:uppercase}
-    .bg.b{background:var(--ac);color:#fff;border-color:var(--ac)}.bg.d{background:var(--ink);color:var(--bg)}
-    .spot-viz{padding:1.4rem 1.5rem;border-bottom:1px solid var(--ln);background:var(--bg)}
-    .spot-viz svg{display:block;width:100%;height:auto}
-    .spot-viz text{font-family:var(--fm);fill:currentColor}
-    .spot-grid{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--ln)}
-    .scol{padding:1.2rem 1.35rem;border-right:1px solid var(--ln)}.scol:last-child{border-right:none}
-    .scol h4{font:700 .95rem var(--fd);margin:0 0 .5rem;display:flex;align-items:center;gap:.4rem}
-    .scol h4 span{font:600 11px var(--fm);color:var(--ac)}
-    .scol p{margin:0 0 .5rem;font-size:.87rem;color:var(--ink)}.scol p:last-child{margin-bottom:0}
-    .scol ul{margin:.35rem 0 0;padding-left:1.05rem;font-size:.84rem;color:var(--mut)}.scol li{margin-bottom:.25rem}
-    .spot-nav{padding:.9rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;background:var(--sf);font:12px var(--fm)}
-    .nbtn{appearance:none;background:var(--sf);color:var(--ink);border:1px solid var(--ln);padding:.45rem .85rem;font:600 12px var(--fm);cursor:pointer}.nbtn:hover{background:var(--ink);color:var(--bg)}
+    /* Compact IA & Method */
+    .ia-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .box{background:var(--sf);border:1px solid var(--ln);padding:1.4rem 1.5rem}
+    .tag{display:inline-block;padding:.18rem .5rem;font:600 11px var(--fm);text-transform:uppercase;border:1px solid var(--ln);background:var(--s2);margin-bottom:.75rem}
+    .tag.b{background:var(--ac);border-color:var(--ac);color:#fff}
+    .box h3{font:700 1.12rem/1.25 var(--fd);margin:0 0 .5rem}
+    .box p{margin:0;font-size:.91rem;color:var(--mut)}
+    .note-dark{margin-top:1.75rem;background:#111;color:#f8f8f5;padding:1.15rem 1.4rem;font:13px/1.55 var(--fm);display:flex;flex-wrap:wrap;gap:.4rem 1rem}
+    html[data-theme="dark"] .note-dark{background:#080808;border:1px solid var(--ls)}
+    .note-dark b{color:var(--lm);text-transform:uppercase}
 
-    /* Other Sections */
-    .pg,.pb{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--ln);background:var(--sf);margin-bottom:1.4rem}
-    .ps,.pc{padding:.85rem .75rem;border-right:1px solid var(--ln)}.ps:last-child,.pc:last-child{border-right:none}
-    .pn,.pc span{display:block;font:600 11px var(--fm);color:var(--ac);margin-bottom:.2rem}
-    .ps b,.pc b{display:block;font:700 .88rem/1.2 var(--fd);margin-bottom:.2rem}.ps p{margin:0;font-size:.77rem;color:var(--mut);line-height:1.35}
-    .eg{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.4rem}
-    .ec,.bc{background:var(--sf);border:1px solid var(--ln);padding:1.2rem}
-    .et{display:flex;justify-content:space-between;font:11px var(--fm);text-transform:uppercase;margin-bottom:.5rem}
-    .ec h3,.bc h3{font:700 1.06rem/1.25 var(--fd);margin:0 0 .45rem}.ec p{margin:0;font-size:.87rem;color:var(--mut)}
-    .pr{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem 1.5rem;padding:1.2rem;background:var(--sf);border:1px solid var(--ln)}
-    .pi2{display:grid;grid-template-columns:24px 1fr;gap:.55rem}.pi2 i{font:600 12px var(--fm);color:var(--ac);font-style:normal}
-    .pi2 b{display:block;font-size:.89rem;margin-bottom:.15rem}.pi2 span{font-size:.83rem;color:var(--mut)}
-    .lc{background:#111;color:#f8f8f5;padding:1.05rem 1.3rem;margin-top:1.35rem;display:grid;grid-template-columns:165px 1fr;gap:.85rem;font:12px/1.5 var(--fm)}
-    .lc b{color:var(--lm);text-transform:uppercase}
-    .bg2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-bottom:1.5rem}
-    .bc h3{padding-bottom:.45rem;border-bottom:1px solid var(--ls);margin-bottom:.75rem}.bc ul{margin:0;padding-left:1.1rem}.bc li{margin-bottom:.45rem;font-size:.88rem}
-    .fl{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.2rem;border-top:1px solid var(--ln);font:12px var(--fm)}
-    .bl{display:inline-block;padding:.5rem .85rem;border:1px solid var(--ln);background:var(--sf);text-decoration:none;font-weight:500}.bl:hover{background:var(--ink);color:var(--bg)}
+    /* Simple Journey Strip */
+    .steps{display:grid;grid-template-columns:repeat(6,1fr);border:1px solid var(--ln);background:var(--sf);margin-top:1.75rem}
+    .step{padding:1rem .9rem;border-right:1px solid var(--ln);font-size:.84rem}
+    .step:last-child{border-right:none}
+    .step span{display:block;font:600 11px var(--fm);color:var(--ac);margin-bottom:.2rem}
+    .step b{font-family:var(--fd);font-size:.95rem}
+
+    /* Footer */
+    footer{padding:2.5rem 0 3.5rem}
+    .fl{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem;font:13px var(--fm)}
+    .bl{display:inline-block;padding:.55rem .95rem;border:1px solid var(--ln);background:var(--sf);text-decoration:none;font-weight:500}.bl:hover{background:var(--ink);color:var(--bg)}
     .bl.p{background:var(--ac);border-color:var(--ac);color:#fff}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
-    @media(max-width:960px){:root{--rw:56px}.cnt{padding:1.8rem 1.2rem}.hb,.cgrid,.spot-grid,.bg2,.pr,.eg{grid-template-columns:1fr}.scol{border-right:0;border-bottom:1px solid var(--ln)}.scol:last-child{border-bottom:none}.hm{grid-template-columns:repeat(2,1fr)}.mc:nth-child(2){border-right:none}.mc:nth-child(1),.mc:nth-child(2){border-bottom:1px solid var(--ln)}.pg,.pb{grid-template-columns:repeat(2,1fr)}.ps:nth-child(even),.pc:nth-child(even){border-right:none}.ps,.pc{border-bottom:1px solid var(--ln)}}
-    @media(max-width:680px){.ti{padding:.65rem .9rem;flex-wrap:wrap}.inst,.theme-toggle{display:none}.mobile-theme{display:inline-block}.nav{gap:.7rem}.nav a{font-size:.82rem}.pi,.lc{grid-template-columns:1fr;gap:.3rem;padding:.65rem .9rem}.bi{grid-template-columns:1fr}.rail{border-right:0;border-bottom:1px solid var(--ls);padding:.55rem .9rem;flex-direction:row;align-items:center}.cnt{padding:1.35rem .9rem}.spot-h,.spot-viz,.scol{padding:1rem .9rem}.hm,.pg,.pb{grid-template-columns:1fr}.mc,.ps,.pc{border-right:0;border-bottom:1px solid var(--ln)}.mc:last-child,.ps:last-child,.pc:last-child{border-bottom:none}.chero{grid-template-columns:1fr;gap:.4rem}}
+
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media(max-width:900px){.cases,.ia-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(3,1fr)}.step:nth-child(3){border-right:none}.step:nth-child(-n+3){border-bottom:1px solid var(--ln)}}
+    @media(max-width:680px){.ti{padding:.7rem 1rem;flex-wrap:wrap}.inst,.theme-toggle{display:none}.mobile-theme{display:inline-block}.nav{gap:.85rem}.wrap,.pi{padding-left:1rem;padding-right:1rem}section{padding:2.4rem 0}.cb{padding:1.2rem 1.15rem}.stat{flex-direction:column;gap:.25rem}.steps{grid-template-columns:repeat(2,1fr)}.step:nth-child(even){border-right:none}.step{border-bottom:1px solid var(--ln)}}
   </style>
 </head>
 <body>
@@ -126,10 +105,9 @@
     <div class="ti">
       <a class="brand" href="#portada">GCD—2026</a>
       <nav class="nav" aria-label="Navegación principal">
-        <a href="#casos">Casos (4)</a>
+        <a href="#casos">Los 4 casos</a>
         <a href="#uso-ia">Uso de IA</a>
-        <a href="#curso">El Curso</a>
-        <a href="#balance">Balance</a>
+        <a href="#metodo">Cómo trabajamos</a>
       </nav>
       <span class="inst">Universidad de Chile</span>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema claro u oscuro">Tema</button>
@@ -139,325 +117,189 @@
 
   <div class="pbar" role="note" aria-label="Aviso de privacidad y datos">
     <div class="pi">
-      <span class="pl">Privacidad y datos</span>
-      <span>Los nombres de las y los estudiantes permanecen reservados para proteger su privacidad. Los gabinetes trabajaron con datos públicos reales y trazables; las pruebas de Unidad III son simulaciones críticas de mesa con IA y no demuestran impacto real en terreno.</span>
+      <b>Privacidad y datos</b>
+      <span>Nombres de estudiantes reservados. Casos construidos sobre datos públicos reales; las pruebas con IA son simulaciones críticas de mesa y no reemplazan pilotos en terreno.</span>
     </div>
   </div>
 
   <main id="contenido">
-    <!-- 01 · PORTADA -->
-    <section id="portada" class="band" aria-labelledby="t1">
-      <div class="bi">
-        <aside class="rail" aria-hidden="true"><span class="rt">Memoria<br />de<br />curso</span><span class="rn">01</span></aside>
-        <div class="cnt">
-          <p class="k">Electivo impartido en la Facultad de Gobierno · Universidad de Chile · Administración Pública</p>
-          <h1 id="t1" class="ht">Gobernar<br />con Datos <span>2026</span></h1>
-          <p class="hs">Inteligencia Artificial, Evidencia y Política Pública · 2º Semestre 2026</p>
-          <div class="cr"><b>EDUARDO VEGA TOLEDO · VALENTINA CARIAGA</b><span>Equipo de co-docencia y diseño pedagógico</span></div>
-          <div class="hb">
-            <p class="hl"><strong>De un mandato público a una decisión costeada, estresada con IA y defendida ante comité.</strong> Cuatro gabinetes de Administración Pública construyeron durante 15 semanas un único Expediente de decisión pública sobre datos abiertos reales.</p>
-            <div class="bb">
-              <span>Explora abajo el Atlas Visual de los 4 casos que llegaron a defensa final en el cierre del semestre.</span>
-              <span style="color:var(--lm)">→ Datos públicos reales · Asistente DIPRES + IA multi-modelo · Decreto 854</span>
+    <section id="portada" aria-labelledby="t1">
+      <div class="wrap">
+        <p class="k">Facultad de Gobierno · Universidad de Chile · Administración Pública</p>
+        <h1 id="t1" class="ht">Gobernar<br />con Datos <span>2026</span></h1>
+        <p class="lead">Durante 15 semanas, cuatro gabinetes estudiantiles transformaron problemas públicos reales en soluciones diseñadas, puestas a prueba con inteligencia artificial y presupuestadas bajo reglas fiscales chilenas.</p>
+        <div class="meta">
+          <span><b>Eduardo Vega Toledo · Valentina Cariaga</b> — Co-docencia</span>
+          <span>2º Semestre 2026 · 4 casos · 1 Expediente acumulativo por equipo</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos" aria-labelledby="t2">
+      <div class="wrap">
+        <div class="sh">
+          <p class="k">Lo que construyeron los gabinetes</p>
+          <h2 id="t2" class="st">Cuatro problemas públicos, cuatro propuestas</h2>
+          <p class="si">Cada equipo trabajó todo el semestre sobre el mismo caso: diagnosticó con datos abiertos, diseñó un servicio centrado en las personas, lo estresó con IA y calculó su presupuesto.</p>
+        </div>
+
+        <div class="cases">
+          <!-- CASO 1 -->
+          <article class="card">
+            <div class="art"><img src="caso-01.webp" alt="Ilustración editorial de patrulla mixta y paradero con botón solar de pánico en Santiago" width="800" height="450" loading="eager" /></div>
+            <div class="cb">
+              <div class="ctop"><span class="num">01 · Seguridad Pública</span><span class="loc">Estación Central</span></div>
+              <h3>Patrullaje mixto OS-14 y botones autónomos</h3>
+              <div class="stat"><b>22m → 6m</b><span>Tiempo de llegada a la alerta más grave tras rediseñar el despacho en simulación.</span></div>
+              <ul class="pts">
+                <li><strong>El problema:</strong> gastar más por habitante en cámaras aisladas no redujo los robos (r = −0,07) porque faltaba respuesta policial en terreno.</li>
+                <li><strong>La propuesta:</strong> patrullas mixtas Municipio–Carabineros focalizadas mes a mes con datos CEAD y denuncia asistida en el lugar.</li>
+                <li><strong>Qué destrabó la IA:</strong> al simular un apagón y un "turbazo" simultáneo, agregaron despacho por gravedad y 10 botones GSM 4G con panel solar.</li>
+              </ul>
+              <details>
+                <summary>Ver presupuesto y fuentes</summary>
+                <div class="det">
+                  <span><b>Presupuesto anual:</b> $60,7M CLP ($50.602 por caso · 1.200 alertas/año; Decreto 854: Subt. 21 $46,9M, Subt. 29 $7,5M, Subt. 22 $6,4M).</span>
+                  <span><b>Sensibilidad (−25% cierres):</b> arranque gradual con 1 operador y desborde a central base.</span>
+                  <span><b>Fuentes:</b> CEAD, SINIM, ENUSC, Censo 2024 y convenios OS-14.</span>
+                </div>
+              </details>
             </div>
-          </div>
-          <div class="hm" aria-label="Indicadores del semestre">
-            <div class="mc"><div class="mv b">4</div><div class="ml">Casos en defensa final</div></div>
-            <div class="mc"><div class="mv">15 / 30</div><div class="ml">Semanas · Sesiones</div></div>
-            <div class="mc"><div class="mv">1</div><div class="ml">Expediente acumulativo</div></div>
-            <div class="mc"><div class="mv">E1–E3</div><div class="ml">Cortes de igual peso</div></div>
-          </div>
+          </article>
+
+          <!-- CASO 2 -->
+          <article class="card">
+            <div class="art"><img src="caso-02.webp" alt="Ilustración editorial de familia conectada por teléfono directamente con un colegio y equipo de apoyo" width="800" height="450" loading="eager" /></div>
+            <div class="cb">
+              <div class="ctop"><span class="num">02 · Educación</span><span class="loc">3 comunas RM</span></div>
+              <h3>Matrícula asistida por RUT y apoyo psicosocial</h3>
+              <div class="stat"><b>5–10 min</b><span>Ingreso telefónico sin pedir escáner ni papeles a familias en situación vulnerable.</span></div>
+              <ul class="pts">
+                <li><strong>El problema:</strong> jóvenes desvinculados con causas judiciales chocan con trámites fragmentados y colegios sin apoyo para recibirlos.</li>
+                <li><strong>La propuesta:</strong> canal telefónico del MINEDUC que gestiona la vacante y acompaña al colegio receptor durante el primer semestre.</li>
+                <li><strong>Qué destrabó la IA:</strong> al simular una abuela sin computador y colegios que rechazaban el cupo, crearon interoperabilidad por RUT y un equipo psicosocial itinerante.</li>
+              </ul>
+              <details>
+                <summary>Ver presupuesto y fuentes</summary>
+                <div class="det">
+                  <span><b>Presupuesto semestral:</b> $183,3M CLP para 500 matrículas ($366.600 por alumno/año; Subt. 21 $136,8M, difusión $30M, CRM $11,5M, API $5,5M).</span>
+                  <span><b>Sensibilidad:</b> contratación gradual por fases según demanda real en marcha blanca.</span>
+                  <span><b>Fuentes:</b> Datos Abiertos Mineduc (2010–2024) e Informe RPA Fiscalía (2020–2024).</span>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- CASO 3 -->
+          <article class="card">
+            <div class="art"><img src="caso-03.webp" alt="Ilustración editorial de tres médicos especialistas llegando juntos a un hospital regional conectados al mapa de Chile" width="800" height="450" loading="lazy" /></div>
+            <div class="cb">
+              <div class="ctop"><span class="num">03 · Salud Pública</span><span class="loc">10 Servicios de Salud</span></div>
+              <h3>Postulación PAO en equipos y semáforo de cupos</h3>
+              <div class="stat"><b>350 esp.</b><span>Piloto en 17 especialidades críticas permitiendo postular juntos hasta a 3 médicos.</span></div>
+              <ul class="pts">
+                <li><strong>El problema:</strong> el actual esquema de devolución de becas (PAO) separa familias y genera renuncias o fugas del sistema público.</li>
+                <li><strong>La propuesta:</strong> plataforma centralizada para postular individualmente o en equipos acoplados a vacantes reales, sin crear cargos extra.</li>
+                <li><strong>Qué destrabó la IA:</strong> al testear zonas rurales y el riesgo de asignación forzosa, sumaron un semáforo de probabilidad y canal telefónico de apoyo.</li>
+              </ul>
+              <details>
+                <summary>Ver presupuesto y fuentes</summary>
+                <div class="det">
+                  <span><b>Inversión Año 1:</b> $213,8M CLP ($610.857 por especialista; MVP Web $80M, equipo técnico $55,2M, hosting y soporte $78,6M). Sueldos de devolución ya decretados ($0 extra).</span>
+                  <span><b>Fuentes:</b> Consultas y listas de espera por Servicio de Salud + solicitud de transparencia PIFRE.</span>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <!-- CASO 4 -->
+          <article class="card">
+            <div class="art"><img src="caso-04.webp" alt="Ilustración editorial de un orientador municipal entregando un permiso provisorio a un comerciante en una feria libre ordenada" width="800" height="450" loading="lazy" /></div>
+            <div class="cb">
+              <div class="ctop"><span class="num">04 · Ferias Libres</span><span class="loc">Municipios + SERCOTEC</span></div>
+              <h3>Orientación en terreno y Permiso Provisorio</h3>
+              <div class="stat"><b>20 min</b><span>Inscripción en la misma feria sin perder el día de trabajo, con respuesta en 5–7 días.</span></div>
+              <ul class="pts">
+                <li><strong>El problema:</strong> comerciantes informales ("coleros") que buscan regularizarse se topan con falta de cupos, trámites confusos y temor a fiscalización.</li>
+                <li><strong>La propuesta:</strong> abordaje preventivo en feria con folio de postulación, articulado con ordenanza local (Ley 21.815) y Registro del SII.</li>
+                <li><strong>Qué destrabó la IA:</strong> ante la pregunta <em>"¿puedo seguir trabajando mientras tramito?"</em>, incorporaron un Permiso Provisorio y lista de espera con aviso cada 15 días.</li>
+              </ul>
+              <details>
+                <summary>Ver validación y fuentes</summary>
+                <div class="det">
+                  <span><b>Escalamiento:</b> ensayo de 1 jornada (15 coleros) → piloto de 2 jornadas (25 coleros) → proyección Año 1 de 5.000 beneficiarios.</span>
+                  <span><b>Regla de campo:</b> éxito si ≥50% completa inscripción; rediseño si abandono supera 30%.</span>
+                  <span><b>Fuentes:</b> Ordenanzas municipales, Ley N° 21.815 y Registro de Subsistencia del SII.</span>
+                </div>
+              </details>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 02 · ATLAS VISUAL DE LOS 4 CASOS (PROTAGONISTA) -->
-    <section id="casos" class="band" aria-labelledby="t2">
-      <div class="bi">
-        <aside class="rail" aria-hidden="true"><span class="rt">Atlas<br />visual<br />casos</span><span class="rn">02</span></aside>
-        <div class="cnt">
-          <p class="k">Qué lograron los cuatro gabinetes · Edición 2026</p>
-          <h2 id="t2" class="st">Cuatro problemas públicos, cuatro rediseños con datos e IA</h2>
-          <p class="si">Haz clic en cualquiera de las cuatro tarjetas para abrir su lámina infográfica completa, el antes/después del testeo con IA y el presupuesto bajo Decreto 854.</p>
-
-          <div class="cgrid" id="case-grid" role="tablist" aria-label="Selector visual de los 4 gabinetes"></div>
-
-          <article class="spot" id="case-spot" aria-live="polite"></article>
+    <section id="uso-ia" aria-labelledby="t3">
+      <div class="wrap">
+        <div class="sh">
+          <p class="k">Inteligencia artificial con criterio humano</p>
+          <h2 id="t3" class="st">Usamos IA en todo el semestre, nunca en piloto automático</h2>
+          <p class="si">Cada interacción siguió una regla simple: intento propio primero, verificación contra fuentes reales y decisión final humana.</p>
+        </div>
+        <div class="ia-grid">
+          <article class="box">
+            <span class="tag b">Asistente propio</span>
+            <h3>"Cristina", evaluadora DIPRES</h3>
+            <p>Un Gemini Gem entrenado con el estándar Ex-Ante del curso que actuó como contraparte socrática para desafiar mandatos y evidencia sin hacerles el trabajo.</p>
+          </article>
+          <article class="box">
+            <span class="tag">Multi-modelo</span>
+            <h3>Bitácoras en Gemini, Claude y ChatGPT</h3>
+            <p>Desde Unidad I hasta el cierre: detectar saltos lógicos, revisar fórmulas, cazar alucinaciones y someter cada servicio a usuarios y escenarios adversos.</p>
+          </article>
+          <article class="box">
+            <span class="tag">Operación docente</span>
+            <h3>IA también del lado docente</h3>
+            <p>Cápsula de instrucciones narrada con voz local durante el paro de octubre, demostración de prototipado HTML en aula y auditoría asistida de planillas y fuentes.</p>
+          </article>
+        </div>
+        <div class="note-dark" role="note">
+          <b>Límite clave</b>
+          <span>Simular con IA ayuda a descubrir fallas temprano, pero nunca demuestra impacto real ni reemplaza pilotos en terreno.</span>
         </div>
       </div>
     </section>
 
-    <!-- 03 · ECOSISTEMA DE IA -->
-    <section id="uso-ia" class="band" aria-labelledby="t3">
-      <div class="bi">
-        <aside class="rail" aria-hidden="true"><span class="rt">IA bajo<br />control<br />humano</span><span class="rn">03</span></aside>
-        <div class="cnt">
-          <p class="k">Ecosistema de IA transversal · Human-in-the-Loop</p>
-          <h2 id="t3" class="st">IA en todo el ciclo: asistente DIPRES, trabajo multi-modelo y prueba de estrés</h2>
-          <p class="si">La inteligencia artificial operó durante las 15 semanas —tanto en manos de los gabinetes (Gemini, Claude, ChatGPT y el asistente propio del curso) como en la producción docente— bajo una rutina auditable.</p>
-          <div class="pb">
-            <div class="pc"><span>01</span><b>Intento propio</b></div>
-            <div class="pc"><span>02</span><b>Propósito</b></div>
-            <div class="pc"><span>03</span><b>Entrada permitida</b></div>
-            <div class="pc"><span>04</span><b>Verificación</b></div>
-            <div class="pc"><span>05</span><b>Corrección</b></div>
-            <div class="pc"><span>06</span><b>Decisión humana</b></div>
-          </div>
-          <div class="eg">
-            <article class="ec"><div class="et"><span class="bg b">Asistente propio</span><span>Gemini Gem</span></div><h3>"Cristina", evaluadora DIPRES</h3><p>Asistente diseñada a medida con base de conocimiento del curso y estándar Ex-Ante DIPRES/MDSF. Operó como contraparte técnica con andamiaje socrático para cuestionar mandatos, carillas y evidencia sin resolver el trabajo.</p></article>
-            <article class="ec"><div class="et"><span class="bg d">Multi-modelo</span><span>Unidades I–III</span></div><h3>Bitácoras en Gemini, Claude y ChatGPT</h3><p><b>U1:</b> saltos lógicos, explicaciones rivales y contraste con rúbrica. <b>U2:</b> apoyo en fórmulas, diccionarios y detección de alucinaciones. <b>U3:</b> SCAMPER, simulación crítica en escenarios adversos y exploración inicial de costos.</p></article>
-            <article class="ec"><div class="et"><span class="bg">Soporte docente</span><span>Aula y paro</span></div><h3>IA en la operación del curso</h3><p>Cápsula narrada de E2 con síntesis de voz local (Voicebox + Remotion, 12m 28s) durante el paro de octubre, demostración de prototipado HTML en aula y auditoría técnica asistida de planillas, fórmulas y fuentes.</p></article>
-          </div>
-          <div class="lc" role="note"><b>Límite epistemológico</b><span>Ninguna respuesta o simulación con modelos de lenguaje demuestra impacto real ni reemplaza pilotos en terreno, convenios legales ni cotizaciones en Mercado Público. Cada expediente separó lo probado en mesa de la prueba real pendiente.</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 · ARQUITECTURA DEL CURSO -->
-    <section id="curso" class="band" aria-labelledby="t4">
-      <div class="bi">
-        <aside class="rail" aria-hidden="true"><span class="rt">Diseño<br />del<br />curso</span><span class="rn">04</span></aside>
-        <div class="cnt">
-          <p class="k">Arquitectura pedagógica</p>
+    <section id="metodo" aria-labelledby="t4">
+      <div class="wrap">
+        <div class="sh">
+          <p class="k">Cómo funcionó el curso</p>
           <h2 id="t4" class="st">Un solo Expediente de punta a punta</h2>
-          <p class="si">Lunes de marco y criterio; miércoles de producción en aula. Sin exigir programación: Excel y Google Sheets fueron el piso técnico común junto a herramientas adaptadas del Laboratorio de Gobierno.</p>
-          <div class="pg">
-            <div class="ps"><span class="pn">01</span><b>Mandato</b><p>Autoridad, atribuciones y actores de veto.</p></div>
-            <div class="ps"><span class="pn">02</span><b>Problema</b><p>Causa raíz y evidencia centrada en personas.</p></div>
-            <div class="ps"><span class="pn">03</span><b>Evidencia</b><p>Datos reales, normalización, tasas y límites.</p></div>
-            <div class="ps"><span class="pn">04</span><b>Alternativas</b><p>SCAMPER, viaje ideal y plano del servicio.</p></div>
-            <div class="ps"><span class="pn">05</span><b>Simulación IA</b><p>Pruebas en escenarios adversos y rediseño.</p></div>
-            <div class="ps"><span class="pn">06</span><b>Presupuesto</b><p>Gobernanza, Decreto 854 y sensibilidad.</p></div>
-          </div>
-          <div class="eg">
-            <article class="ec"><div class="et"><span class="bg">Corte 1 de 3</span><span>Unidad I</span></div><h3>E1 · Autoridad y problema público</h3><p>Mandato institucional, mapa de actores, evidencia centrada en personas y reformulación fundada del problema.</p></article>
-            <article class="ec"><div class="et"><span class="bg">Corte 2 de 3</span><span>Unidad II</span></div><h3>E2 · Evidencia para decidir</h3><p>Fuentes oficiales trazables, planilla reproducible, indicadores con denominadores verificados, gráficos y defensa grabada.</p></article>
-            <article class="ec"><div class="et"><span class="bg b">Corte 3 de 3</span><span>Cierre final</span></div><h3>E3 · Diseño, prueba, costeo y defensa</h3><p>Rediseño tras simulación IA, gobernanza, costeo en Subtítulos 21, 22 y 29, sensibilidad y defensa individual ante comité.</p></article>
-          </div>
+          <p class="si">Sin exigir programación: Excel, datos abiertos reales, herramientas adaptadas del Laboratorio de Gobierno y presupuesto por subtítulos (Decreto 854).</p>
         </div>
-      </div>
-    </section>
-
-    <!-- 05 · BALANCE Y CRÉDITOS -->
-    <section id="balance" class="band" aria-labelledby="t5">
-      <div class="bi">
-        <aside class="rail" aria-hidden="true"><span class="rt">Balance<br />y<br />créditos</span><span class="rn">05</span></aside>
-        <div class="cnt">
-          <p class="k">Reflexión del semestre · 2026</p>
-          <h2 id="t5" class="st">Aprendizajes y ajustes en el camino</h2>
-          <div class="bg2">
-            <div class="bc">
-              <h3>Lo que funcionó bien</h3>
-              <ul>
-                <li><strong>Expediente único:</strong> impidió desconectar las soluciones de las cifras y límites del diagnóstico.</li>
-                <li><strong>IA como contraparte y prueba de estrés:</strong> Cristina + simulaciones adversas detonaron los mejores rediseños (interoperabilidad por RUT, botones solares, permiso provisorio, semáforo de demanda).</li>
-                <li><strong>Decreto 854 y sensibilidad:</strong> preguntar qué pasa si la cobertura cae 25% disciplinó todas las propuestas.</li>
-                <li><strong>Auditoría de fuentes:</strong> revisar fórmulas y enlaces permitió retroalimentación técnica precisa.</li>
-              </ul>
-            </div>
-            <div class="bc">
-              <h3>Ajustes que exigió la realidad</h3>
-              <ul>
-                <li><strong>Contingencia de octubre:</strong> ante el paro se grabaron cápsulas narradas con voz local y se consolidaron E3 y E4 en una entrega final integradora de igual peso que E1 y E2.</li>
-                <li><strong>Menos burocracia de fichas:</strong> tras feedback intermedio en U-Cursos, se redujo la fricción repetitiva en fichas de IA manteniendo la verificación humana.</li>
-                <li><strong>Frontera de evidencia:</strong> se reforzó distinguir simulaciones, precios por cotizar y datos verificados.</li>
-              </ul>
-            </div>
-          </div>
-          <footer class="fl">
-            <div><strong>Gobernar con Datos · 2026</strong> · Facultad de Gobierno, Universidad de Chile<br /><span style="color:var(--mut)">Co-docencia: Eduardo Vega Toledo y Valentina Cariaga</span></div>
-            <div style="display:flex;gap:.6rem;flex-wrap:wrap"><a class="bl p" href="https://evegat.cl/docencia/">← Volver a Docencia en evegat.cl</a><a class="bl" href="#portada">Subir ↑</a></div>
-          </footer>
+        <div class="steps" aria-label="Recorrido del curso en seis etapas">
+          <div class="step"><span>01</span><b>Mandato</b></div>
+          <div class="step"><span>02</span><b>Problema</b></div>
+          <div class="step"><span>03</span><b>Evidencia</b></div>
+          <div class="step"><span>04</span><b>Diseño</b></div>
+          <div class="step"><span>05</span><b>Prueba IA</b></div>
+          <div class="step"><span>06</span><b>Presupuesto</b></div>
         </div>
       </div>
     </section>
   </main>
 
+  <footer>
+    <div class="wrap fl">
+      <div><strong>Gobernar con Datos · 2026</strong> · Facultad de Gobierno, Universidad de Chile<br /><span style="color:var(--mut)">Eduardo Vega Toledo y Valentina Cariaga</span></div>
+      <div style="display:flex;gap:.65rem;flex-wrap:wrap">
+        <a class="bl p" href="https://evegat.cl/docencia/">← Volver a Docencia</a>
+        <a class="bl" href="#portada">Subir ↑</a>
+      </div>
+    </div>
+  </footer>
+
   <script>
     (function(){
-      var CASES=[
-        {
-          id:'seguridad',num:'G01',cat:'Seguridad Pública',loc:'Estación Central · 12 meses',col:'var(--c1)',
-          title:'Patrullaje mixto OS-14 y botones autónomos 4G',
-          hero:'22m → 6m',heroLbl:'Tiempo de llegada en alerta crítica',heroSub:'Simulación "turbazo" · Presupuesto $60,7M/año',
-          ico:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"/></svg>',
-          mini:'<svg viewBox="0 0 320 42"><rect x="0" y="6" width="230" height="11" fill="var(--ink)" opacity=".28"/><text x="236" y="15" font-family="IBM Plex Mono,monospace" font-size="10" fill="var(--mut)">V1: 22m</text><rect x="0" y="24" width="63" height="11" fill="var(--c1)"/><text x="69" y="33" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="var(--c1)">V2: 6m (meta ≤10m)</text><line x1="105" y1="2" x2="105" y2="39" stroke="var(--c1)" stroke-dasharray="3 2"/></svg>',
-          desc:'Redirige el gasto municipal desde cámaras aisladas hacia patrullas mixtas Municipio–Carabineros con despacho por gravedad, 10 botones solares GSM 4G y denuncia asistida en terreno.',
-          pills:['$60.722.898 / año','$50.602 / caso','Meta: 1.200 alertas','r = −0,07 gasto vs. delito'],
-          viz:'<svg viewBox="0 0 880 230" role="img" aria-label="Infografía Gabinete Seguridad Pública">'
-            +'<rect x="0" y="0" width="424" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="18" y="26" font-size="12" font-weight="700" fill="var(--c1)">01 · ANTES vs. DESPUÉS EN SIMULACIÓN ("TURBAZO")</text>'
-            +'<text x="18" y="44" font-size="11" fill="var(--mut)">3 alertas simultáneas · Línea punteada = meta ≤10 min</text>'
-            +'<line x1="210" y1="58" x2="210" y2="188" stroke="var(--c1)" stroke-width="2" stroke-dasharray="5 4"/>'
-            +'<text x="216" y="70" font-size="11" font-weight="700" fill="var(--c1)">META 10m</text>'
-            +'<text x="18" y="92" font-size="12" fill="var(--mut)">V1 · Alerta 1</text><rect x="130" y="78" width="56" height="20" fill="var(--mut)" opacity=".45"/><text x="192" y="92" font-size="11">7m</text>'
-            +'<text x="18" y="122" font-size="12" fill="var(--mut)">V1 · Alerta 2</text><rect x="130" y="108" width="128" height="20" fill="var(--ink)" opacity=".75"/><text x="264" y="122" font-size="11">16m · FALLA</text>'
-            +'<text x="18" y="152" font-size="12" fill="var(--mut)">V1 · Alerta 3</text><rect x="130" y="138" width="176" height="20" fill="var(--ink)"/><text x="312" y="152" font-size="11">22m · FALLA</text>'
-            +'<text x="18" y="182" font-size="12" font-weight="700" fill="var(--c1)">V2 · Grave</text><rect x="130" y="168" width="48" height="20" fill="var(--c1)"/><text x="184" y="182" font-size="11" font-weight="700" fill="var(--c1)">6m</text><text x="218" y="182" font-size="11" font-weight="700" fill="var(--c1)">3/3 OK</text>'
-            +'<text x="18" y="212" font-size="11" fill="var(--mut)">+ 10 botones con batería solar resuelven el escenario de apagón</text>'
-            +'<rect x="444" y="0" width="436" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="462" y="26" font-size="12" font-weight="700">02 · PRESUPUESTO ANUAL DECRETO 854 ($60,7M)</text>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--ink)" stroke-width="26" stroke-dasharray="271 352" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--c1)" stroke-width="26" stroke-dasharray="43 352" stroke-dashoffset="-271" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--lm)" stroke-width="26" stroke-dasharray="38 352" stroke-dashoffset="-314" transform="rotate(-90 540 126)"/>'
-            +'<text x="540" y="122" text-anchor="middle" font-size="16" font-weight="700">$60,7M</text>'
-            +'<text x="540" y="139" text-anchor="middle" font-size="10" fill="var(--mut)">$50.602/caso</text>'
-            +'<rect x="628" y="76" width="12" height="12" fill="var(--ink)"/><text x="648" y="87" font-size="12" font-weight="600">Subt. 21 Personal · 77,2%</text><text x="648" y="102" font-size="11" fill="var(--mut)">$46,86M (1 analista + 2 oper.)</text>'
-            +'<rect x="628" y="118" width="12" height="12" fill="var(--c1)"/><text x="648" y="129" font-size="12" font-weight="600" fill="var(--c1)">Subt. 29 Equipamiento · 12,3%</text><text x="648" y="144" font-size="11" fill="var(--mut)">$7,49M (11 botones 4G + solar)</text>'
-            +'<rect x="628" y="160" width="12" height="12" fill="var(--lm)" stroke="var(--ink)"/><text x="648" y="171" font-size="12" font-weight="600">Subt. 22 Operación · 10,5%</text><text x="648" y="186" font-size="11" fill="var(--mut)">$6,37M (software despacho, 4G)</text>'
-            +'<text x="462" y="212" font-size="11" fill="var(--mut)">Sensibilidad −25%: sube a $67.470/caso → arranque con 1 operador</text></svg>',
-          c1:{t:'Diagnóstico real',p:'El cruce SINIM–CEAD–Censo 2024 mostró ausencia de relación entre mayor gasto municipal y menos delitos (r = −0,07), con +33,1% en robos por sorpresa y 58,7% de cifra negra (ENUSC).',l:['Fuentes: CEAD, SINIM, ENUSC, Censo 2024, OS-14.','Causa: cámaras aisladas sin atribuciones de detención.']},
-          c2:{t:'Qué cambió tras IA',p:'La simulación rompió el diseño en dos frentes: saturación por despacho en orden de llegada y desconexión de un adulto mayor en apagón.',l:['Despacho por gravedad + apoyo del cuadrante vecino.','10 botones GSM 4G con energía solar en paraderos.']},
-          c3:{t:'Gobernanza y piloto',p:'Piloto de 12 meses en 2 cuadrantes críticos de Estación Central (revisión quincenal Municipio–Comisaría, Ley 21.802).',l:['Meta: ≥80% llegadas ≤10 min y ≥60% con denuncia.','Prueba real pendiente: ensayo de 30 días con partes OS-14.']}
-        },
-        {
-          id:'educacion',num:'G02',cat:'Educación · MINEDUC',loc:'3 comunas RM · 1 semestre',col:'var(--c2)',
-          title:'Matrícula asistida por RUT y equipo psicosocial',
-          hero:'5–10 min',heroLbl:'Ingreso telefónico sin subir papeles',heroSub:'500 matrículas meta · 80% en <15 días',
-          ico:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
-          mini:'<svg viewBox="0 0 320 42"><rect x="0" y="6" width="148" height="28" fill="var(--ink)" opacity=".12" stroke="var(--ln)"/><text x="8" y="24" font-family="IBM Plex Mono,monospace" font-size="10" fill="var(--mut)">V1: Escáner → Abandono</text><text x="155" y="24" font-family="IBM Plex Mono,monospace" font-size="12" font-weight="700" fill="var(--c2)">→</text><rect x="172" y="6" width="148" height="28" fill="var(--c2)"/><text x="180" y="24" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#fff">V2: Solo RUT · 5–10m</text></svg>',
-          desc:'Facilitador telefónico de reinserción escolar para jóvenes desvinculados por causas judiciales, con interoperabilidad por defecto y equipo psicosocial itinerante para el colegio receptor.',
-          pills:['$183.300.000 / semestre','$366.600 / alumno-año','500 matrículas','10 psicosociales itinerantes'],
-          viz:'<svg viewBox="0 0 880 230" role="img" aria-label="Infografía Gabinete Educación">'
-            +'<rect x="0" y="0" width="424" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="18" y="26" font-size="12" font-weight="700" fill="var(--c2)">01 · REDISEÑO TRAS TESTEO (ACCESO Y ÚLTIMA MILLA)</text>'
-            +'<rect x="18" y="42" width="388" height="68" fill="var(--s2)" stroke="var(--ln)"/>'
-            +'<text x="30" y="63" font-size="12" font-weight="700">V1 · Trámite documental + gestión aislada</text>'
-            +'<text x="30" y="82" font-size="11" fill="var(--mut)">✗ Tutora adulta mayor sin escáner → abandona el CRM</text>'
-            +'<text x="30" y="99" font-size="11" fill="var(--mut)">✗ 3 colegios rechazan vacante por falta de apoyo psicosocial</text>'
-            +'<text x="206" y="128" font-size="14" font-weight="700" fill="var(--c2)">↓</text>'
-            +'<rect x="18" y="136" width="388" height="74" fill="var(--c2)"/>'
-            +'<text x="30" y="158" font-size="12" font-weight="700" fill="#fff">V2 · Interoperabilidad por defecto + Apoyo al colegio</text>'
-            +'<text x="30" y="178" font-size="11" fill="var(--lm)">✓ Cruce Registro Civil / PJUD solo con RUT (5–10 min)</text>'
-            +'<text x="30" y="196" font-size="11" fill="#fff">✓ 10 profesionales psicosociales acompañan al colegio receptor</text>'
-            +'<rect x="444" y="0" width="436" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="462" y="26" font-size="12" font-weight="700">02 · PRESUPUESTO SEMESTRAL ($183,3M · 500 MATRÍCULAS)</text>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--ink)" stroke-width="26" stroke-dasharray="262 352" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--c2)" stroke-width="26" stroke-dasharray="58 352" stroke-dashoffset="-262" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--mut)" stroke-width="26" stroke-dasharray="22 352" stroke-dashoffset="-320" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--lm)" stroke-width="26" stroke-dasharray="10 352" stroke-dashoffset="-342" transform="rotate(-90 540 126)"/>'
-            +'<text x="540" y="122" text-anchor="middle" font-size="15" font-weight="700">$183,3M</text>'
-            +'<text x="540" y="139" text-anchor="middle" font-size="10" fill="var(--mut)">$61.100/mes</text>'
-            +'<rect x="628" y="70" width="12" height="12" fill="var(--ink)"/><text x="648" y="81" font-size="12" font-weight="600">Subt. 21 Equipos · 74,6%</text><text x="648" y="96" font-size="11" fill="var(--mut)">$136,8M (contratación por fases)</text>'
-            +'<rect x="628" y="110" width="12" height="12" fill="var(--c2)"/><text x="648" y="121" font-size="12" font-weight="600" fill="var(--c2)">Difusión territorial · 16,4%</text><text x="648" y="136" font-size="11" fill="var(--mut)">$30,0M (campaña 3 comunas)</text>'
-            +'<rect x="628" y="150" width="12" height="12" fill="var(--mut)"/><text x="648" y="161" font-size="12" font-weight="600">CRM + Inducción · 6,3%</text><text x="648" y="176" font-size="11" fill="var(--mut)">$11,5M · API TI: $5,5M (3%)</text>'
-            +'<text x="462" y="212" font-size="11" fill="var(--mut)">Riesgo de capacidad ociosa mitigado con contratos escalonados</text></svg>',
-          c1:{t:'Diagnóstico real',p:'Contraste de Datos Abiertos de Desvinculación (Mineduc 2010–2024) con el Informe RPA de Fiscalía (2020–2024), descartando causalidad simple entre desvinculación y delito.',l:['Foco: reingreso efectivo tras causas judiciales.','Cuello de botella: trámites y resistencia de establecimientos.']},
-          c2:{t:'Qué cambió tras IA',p:'La simulación mostró que pedir documentos digitales expulsaba a tutores mayores y que los colegios sin apoyo rechazaban la vacante.',l:['Interoperabilidad por defecto (Registro Civil / PJUD).','Equipo psicosocial itinerante rotando en ~50 colegios.']},
-          c3:{t:'Gobernanza y piloto',p:'Unidad Especializada de Reinserción (MINEDUC) + mesa mensual SEREMI y comunas. Señal de alerta si rechazo supera 30%.',l:['Prueba pendiente: marcha blanca con 20–30 apoderados reales.','Verificar convenios bajo Ley de Protección de Datos.']}
-        },
-        {
-          id:'salud',num:'G03',cat:'Salud · PIFRE / PAO',loc:'10 Servicios · 17 especialidades',col:'var(--c3)',
-          title:'Postulación PAO en equipos y semáforo de vacantes',
-          hero:'350 esp.',heroLbl:'Piloto cohorte 2027 (35% de egresos)',heroSub:'Hasta 3 profesionales juntos · $0 sueldos extra',
-          ico:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>',
-          mini:'<svg viewBox="0 0 320 42"><rect x="0" y="10" width="320" height="18" fill="var(--sf)" stroke="var(--ln)"/><rect x="0" y="10" width="112" height="18" fill="var(--c3)"/><text x="8" y="23" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#fff">350 (35%)</text><text x="122" y="23" font-family="IBM Plex Mono,monospace" font-size="10" fill="var(--mut)">de 1.000 egresos · 10 Servicios</text></svg>',
-          desc:'Rediseña la devolución del PAO mediante una plataforma centralizada en la Subsecretaría de Redes Asistenciales para postular individualmente o en equipos de hasta 3 especialistas acoplados a cupos reales.',
-          pills:['$213.800.000 Año 1','$610.857 / especialista','10 Servicios prioritarios','Semáforo de demanda'],
-          viz:'<svg viewBox="0 0 880 230" role="img" aria-label="Infografía Gabinete Salud">'
-            +'<rect x="0" y="0" width="424" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="18" y="26" font-size="12" font-weight="700" fill="var(--c3)">01 · ARQUITECTURA DEL PILOTO PAO (COHORTE 2027)</text>'
-            +'<text x="18" y="48" font-size="11" fill="var(--mut)">Focalización sobre 1.000 egresos anuales estimados</text>'
-            +'<rect x="18" y="58" width="388" height="30" fill="var(--s2)" stroke="var(--ln)"/>'
-            +'<rect x="18" y="58" width="136" height="30" fill="var(--c3)"/>'
-            +'<text x="28" y="78" font-size="12" font-weight="700" fill="#fff">350 (35%)</text>'
-            +'<text x="166" y="78" font-size="11" fill="var(--ink)">10 Servicios + 17 especialidades críticas</text>'
-            +'<rect x="18" y="104" width="122" height="68" fill="var(--s2)" stroke="var(--ln)"/><text x="30" y="128" font-size="16" font-weight="700">HASTA 3</text><text x="30" y="146" font-size="11" fill="var(--mut)">Postulación</text><text x="30" y="160" font-size="11" fill="var(--mut)">en equipo</text>'
-            +'<rect x="151" y="104" width="122" height="68" fill="var(--s2)" stroke="var(--ln)"/><text x="163" y="128" font-size="16" font-weight="700">10 OPC.</text><text x="163" y="146" font-size="11" fill="var(--mut)">Acopladas a</text><text x="163" y="160" font-size="11" fill="var(--mut)">cupos reales</text>'
-            +'<rect x="284" y="104" width="122" height="68" fill="var(--lm)" stroke="var(--ln)"/><text x="294" y="128" font-size="15" font-weight="700" fill="#111">SEMÁFORO</text><text x="294" y="146" font-size="11" fill="#111">Probabilidad</text><text x="294" y="160" font-size="11" fill="#111">+ alerta V2</text>'
-            +'<text x="18" y="204" font-size="11" fill="var(--mut)">+ Fono consultas y apoyo en centros rurales para cerrar brecha</text>'
-            +'<rect x="444" y="0" width="436" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="462" y="26" font-size="12" font-weight="700">02 · INVERSIÓN AÑO 1 ($213,8M · $0 SUELDOS EXTRA)</text>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--c3)" stroke-width="26" stroke-dasharray="132 352" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--ink)" stroke-width="26" stroke-dasharray="91 352" stroke-dashoffset="-132" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--lm)" stroke-width="26" stroke-dasharray="25 352" stroke-dashoffset="-223" transform="rotate(-90 540 126)"/>'
-            +'<circle cx="540" cy="126" r="56" fill="none" stroke="var(--mut)" stroke-width="26" stroke-dasharray="104 352" stroke-dashoffset="-248" transform="rotate(-90 540 126)"/>'
-            +'<text x="540" y="122" text-anchor="middle" font-size="15" font-weight="700">$213,8M</text>'
-            +'<text x="540" y="139" text-anchor="middle" font-size="10" fill="var(--mut)">$610.857/esp.</text>'
-            +'<rect x="628" y="72" width="12" height="12" fill="var(--c3)"/><text x="648" y="83" font-size="12" font-weight="600" fill="var(--c3)">Subt. 29 MVP Web · 37,4%</text><text x="648" y="98" font-size="11" fill="var(--mut)">$80,0M (referencial Mercado Público)</text>'
-            +'<rect x="628" y="114" width="12" height="12" fill="var(--ink)"/><text x="648" y="125" font-size="12" font-weight="600">Subt. 21 Equipo SRA · 25,8%</text><text x="648" y="140" font-size="11" fill="var(--mut)">$55,2M (diseño y seguimiento)</text>'
-            +'<rect x="628" y="156" width="12" height="12" fill="var(--mut)"/><text x="648" y="167" font-size="12" font-weight="600">Hosting + operación · 36,8%</text><text x="648" y="182" font-size="11" fill="var(--mut)">$15,0M servidores + $63,6M soporte</text>'
-            +'<text x="462" y="212" font-size="11" fill="var(--mut)">Remuneraciones de devolución ya provisionadas en Servicios de Salud</text></svg>',
-          c1:{t:'Diagnóstico real',p:'Cruce de 12,5M de consultas anuales vs. 1,93M en espera (declarando el límite flujo/stock) más solicitud por Ley de Transparencia sobre distribución PIFRE.',l:['Problema: esquema punitivo y desarraigo familiar incentivan renuncias.','Límite: el indicador no mide calidad clínica.']},
-          c2:{t:'Qué cambió tras IA',p:'El testeo detectó desconexión rural, desfases de egreso en parejas y riesgo de romper equipos si caían en asignación forzosa residual.',l:['Semáforo de demanda + advertencia clara antes de postular.','Fono de consultas y apoyo en universidades/centros.']},
-          c3:{t:'Gobernanza y piloto',p:'Ejecuta Subsecretaría de Redes Asistenciales (SRA) con despliegue a 4 años en 3 etapas y feedback de COLMED.',l:['Resguardo fiscal: solo permite postular donde calcen vacantes reales.','Prueba pendiente: contraste con contrataciones históricas.']}
-        },
-        {
-          id:'ferias',num:'G04',cat:'SERCOTEC · Ferias Libres',loc:'Ordenanza Ley 21.815 · SII',col:'var(--c4)',
-          title:'Orientación en terreno y Permiso Provisorio',
-          hero:'20 min',heroLbl:'Trámite en feria sin perder la jornada',heroSub:'5.000 beneficiarios Año 1 · Piloto 15 → 25',
-          ico:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg>',
-          mini:'<svg viewBox="0 0 320 42"><rect x="0" y="8" width="96" height="24" fill="var(--sf)" stroke="var(--ln)"/><text x="8" y="24" font-family="IBM Plex Mono,monospace" font-size="10">1·Feria</text><text x="100" y="24" font-size="11" fill="var(--c4)">→</text><rect x="114" y="8" width="98" height="24" fill="var(--c4)"/><text x="122" y="24" font-family="IBM Plex Mono,monospace" font-size="10" font-weight="700" fill="#fff">2·20m+Perm.</text><text x="216" y="24" font-size="11" fill="var(--c4)">→</text><rect x="230" y="8" width="90" height="24" fill="var(--ink)"/><text x="238" y="24" font-family="IBM Plex Mono,monospace" font-size="10" fill="#fff">3·5–7d OK</text></svg>',
-          desc:'Sistema integral de orientación preventiva y regularización de "coleros" en ferias libres, articulado con actualización de ordenanza municipal (Ley 21.815) y Registro de Subsistencia del SII.',
-          pills:['5.000 benef. Año 1','12,89% de 38.783','Permiso Provisorio V2','Lista espera c/15 días'],
-          viz:'<svg viewBox="0 0 880 230" role="img" aria-label="Infografía Gabinete Ferias Libres">'
-            +'<rect x="0" y="0" width="446" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="18" y="26" font-size="12" font-weight="700" fill="var(--c4)">01 · VIAJE DEL COMERCIANTE (VERSIÓN V2 TRAS TESTEO)</text>'
-            +'<rect x="18" y="48" width="124" height="84" fill="var(--s2)" stroke="var(--ln)"/><text x="30" y="72" font-size="12" font-weight="700">1 · FERIA</text><text x="30" y="92" font-size="11" fill="var(--mut)">Inspector con</text><text x="30" y="108" font-size="11" fill="var(--mut)">enfoque</text><text x="30" y="122" font-size="11" fill="var(--mut)">preventivo</text>'
-            +'<text x="148" y="95" font-size="16" font-weight="700" fill="var(--c4)">→</text>'
-            +'<rect x="166" y="48" width="132" height="84" fill="var(--c4)"/><text x="178" y="72" font-size="12" font-weight="700" fill="#fff">2 · 20 MIN</text><text x="178" y="92" font-size="11" fill="var(--lm)">Inscripción +</text><text x="178" y="108" font-size="11" fill="#fff">Permiso</text><text x="178" y="122" font-size="11" fill="#fff">Provisorio</text>'
-            +'<text x="304" y="95" font-size="16" font-weight="700" fill="var(--c4)">→</text>'
-            +'<rect x="322" y="48" width="108" height="84" fill="var(--ink)"/><text x="334" y="72" font-size="12" font-weight="700" fill="#fff">3 · 5–7 DÍAS</text><text x="334" y="92" font-size="11" fill="#fff">Respuesta</text><text x="334" y="108" font-size="11" fill="var(--lm)">o lista espera</text><text x="334" y="122" font-size="11" fill="var(--lm)">cada 15d</text>'
-            +'<rect x="18" y="148" width="412" height="58" fill="var(--lm)" stroke="var(--ln)"/>'
-            +'<text x="30" y="170" font-size="11" font-weight="700" fill="#111">PREGUNTA CRÍTICA DETECTADA EN TESTEO:</text>'
-            +'<text x="30" y="190" font-size="11" fill="#111">"¿Puedo seguir trabajando mientras tramito?" → Sí, con Permiso Provisorio</text>'
-            +'<rect x="464" y="0" width="416" height="228" fill="var(--sf)" stroke="var(--ln)"/>'
-            +'<text x="482" y="26" font-size="12" font-weight="700">02 · ESCALAMIENTO PROGRESIVO DE VALIDACIÓN</text>'
-            +'<text x="482" y="64" font-size="12" fill="var(--mut)">Ensayo (1 jornada)</text><rect x="634" y="50" width="32" height="20" fill="var(--mut)"/><text x="674" y="65" font-size="12" font-weight="600">15 coleros</text>'
-            +'<text x="482" y="102" font-size="12" fill="var(--mut)">Piloto (2 jornadas)</text><rect x="634" y="88" width="56" height="20" fill="var(--ink)"/><text x="698" y="103" font-size="12" font-weight="600">25 coleros</text>'
-            +'<text x="482" y="140" font-size="12" font-weight="700" fill="var(--c4)">Meta Año 1 (12,9%)</text><rect x="634" y="126" width="164" height="20" fill="var(--c4)"/><text x="806" y="141" font-size="12" font-weight="700" fill="var(--c4)">5.000</text>'
-            +'<rect x="482" y="164" width="380" height="42" fill="var(--s2)" stroke="var(--ls)"/>'
-            +'<text x="494" y="182" font-size="11" font-weight="700">Regla de decisión en campo:</text>'
-            +'<text x="494" y="198" font-size="11" fill="var(--mut)">Éxito ≥50% inscripción · Rediseño inmediato si abandono &gt;30%</text></svg>',
-          c1:{t:'Diagnóstico real',p:'Comerciantes informales (30–50 años) enfrentan tres barreras juntas: desconocimiento de trámites, falta de cupos y ordenanzas municipales heterogéneas.',l:['Población objetivo estimada: 38.783 personas.','Marco: Ley N° 21.815 + Registro Subsistencia SII.']},
-          c2:{t:'Qué cambió tras IA',p:'El testeo reveló dos quiebres de confianza: incertidumbre cuando no había cupos y temor a perder el sustento durante la tramitación.',l:['Lista de espera voluntaria con actualización cada 15 días.','Permiso Provisorio de Postulación válido ante fiscalización.']},
-          c3:{t:'Gobernanza y piloto',p:'Lidera Coordinador de Innovación Municipal (DIDECO/Fomento) con respaldo técnico SERCOTEC y financiamiento municipal (Subt. 21, 22 y 29).',l:['Ensayo inicial de 1 jornada (15 coleros, 2 inspectores).','Piloto de 2 jornadas (25 coleros) para validar los 20 min.']}
-        }
-      ];
-
-      var grid=document.getElementById('case-grid'),spot=document.getElementById('case-spot'),cur=0;
-
-      function renderGrid(){
-        grid.innerHTML=CASES.map(function(c,i){
-          return '<button type="button" role="tab" aria-selected="'+(i===cur?'true':'false')+'" class="ccard'+(i===cur?' on':'')+'" style="--cc:'+c.col+'" data-i="'+i+'">'
-            +'<div class="cbar"></div><div class="cbody">'
-            +'<div class="ctop"><span class="cnum"><b>'+c.num+'</b> · '+c.cat+'</span><span class="cico">'+c.ico+'</span></div>'
-            +'<h3 class="ctit">'+c.title+'</h3>'
-            +'<div class="chero"><div class="cbig">'+c.hero+'</div><div class="clbl">'+c.heroLbl+'<small>'+c.heroSub+'</small></div></div>'
-            +'<div class="cmini">'+c.mini+'</div>'
-            +'<div class="cfoot"><span>'+c.loc+'</span><span>'+(i===cur?'Viendo ficha ↓':'Ver infografía →')+'</span></div>'
-            +'</div></button>';
-        }).join('');
-        grid.querySelectorAll('.ccard').forEach(function(b){
-          b.addEventListener('click',function(){
-            cur=Number(b.getAttribute('data-i'));
-            renderGrid();renderSpot();
-            spot.scrollIntoView({behavior:'smooth',block:'nearest'});
-          });
-        });
-      }
-
-      function colHtml(n,o){
-        return '<div class="scol"><h4><span>'+n+'</span> '+o.t+'</h4><p>'+o.p+'</p><ul>'+o.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul></div>';
-      }
-
-      function renderSpot(){
-        var c=CASES[cur],prev=(cur+CASES.length-1)%CASES.length,next=(cur+1)%CASES.length;
-        spot.style.borderColor=c.col;
-        spot.innerHTML='<div class="spot-h"><div><div class="spot-pills"><span class="bg d">'+c.num+'</span><span class="bg">'+c.cat+'</span><span class="bg">'+c.loc+'</span></div>'
-          +'<h3 class="spot-t">'+c.title+'</h3><p class="spot-d">'+c.desc+'</p></div>'
-          +'<div class="spot-pills">'+c.pills.map(function(p){return '<span class="bg">'+p+'</span>'}).join('')+'</div></div>'
-          +'<div class="spot-viz">'+c.viz+'</div>'
-          +'<div class="spot-grid">'+colHtml('01',c.c1)+colHtml('02',c.c2)+colHtml('03',c.c3)+'</div>'
-          +'<div class="spot-nav"><button type="button" class="nbtn" id="prev-c">← '+CASES[prev].num+' · '+CASES[prev].cat+'</button>'
-          +'<span>Expediente '+(cur+1)+' de '+CASES.length+'</span>'
-          +'<button type="button" class="nbtn" id="next-c">'+CASES[next].num+' · '+CASES[next].cat+' →</button></div>';
-        document.getElementById('prev-c').addEventListener('click',function(){cur=prev;renderGrid();renderSpot();});
-        document.getElementById('next-c').addEventListener('click',function(){cur=next;renderGrid();renderSpot();});
-      }
-
-      renderGrid();renderSpot();
-
       var r=document.documentElement;
       try{if(localStorage.getItem('gcd-theme')==='dark')r.setAttribute('data-theme','dark')}catch(e){}
       document.querySelectorAll('#theme-toggle,#mobile-theme').forEach(function(b){b.addEventListener('click',function(){
